@@ -161,7 +161,6 @@
     <li><i>Hands-on cone deformations of hyperbolic manifolds</i>, 18th Jun. 2026.</br><span style="color:#63647E">Radboud Uni., Nijmegen: <a href="https://indico.imapp.ru.nl/event/342/">Geometry, Dynamics, and Zeta Functions</a>.</span> [<a href="cones/talk2026_cone_deformation.pdf">slides</a>, <a href="https://aelzenaar.github.io/cones/borromean_rings_video.webm">Borromean rings manifold interior view</a> created with <a href="https://snappy.computop.org/">SnapPy</a>]
     <li><i>Quantifying shape and position of discreteness loci in \( \mathsf{PSL}(2,\mathbb{C}) \)</i>, 13 Mar. 2026.</br><span style="color:#63647E">SLMath, Berkeley: <a href="https://www.slmath.org/programs/368">Topological and Geometric Structures in Low Dimensions</a>, <a href="https://www.slmath.org/seminars/29210#overview_colloquia_seminars">Graduate Seminar</a>.</span> [<a href="kg/shape_of_qh.pdf">notes</a>]
     <li><i>Generalised Ford domains arising from peripheral geometry</i>, 9 Dec. 2025. <br/><span style="color:#63647E">Latrobe Uni., Melbourne: <a href="https://www.austms2025.org.au/">69th Annual Meeting of the AustMS</a>, topology session.</span> [<a href="kg/talk2025_austms.pdf">slides</a>]
-    <li><i>What do knots have to do with algebra?</i>, 27 Nov. 2025. <br/><span style="color:#63647E">Waikato Uni., Hamilton: <a href="https://www.ivvy.com.au/event/COTEX6/home.html">2025 NZMS Colloquium</a>.</span> [<a href="kg/talk2025_nzms.pdf">slides</a>]
     <li><i>Cone manifolds and combination theorems</i>, 22 Oct. 2025. <br/><span style="color:#63647E">Monash Uni., Melbourne: Topology Seminar.</span> [<a href="cones/talk2025_topolseminar.pdf">slides</a>]
     <li><i>Two-bridge knots, genus two surfaces, and discrete groups with two generators</i>, 12 Nov. 2024. <br/><span style="color:#63647E">Uni. Melbourne: <a href="https://sites.google.com/view/agtw/hodgsonfest">Hodgsonfest</a>.</span> [<a href="kg/rileycone.pdf">slides</a>]
     <li><i>What is a Kleinian group?</i>, 21 Sep. 2022. <br/><span style="color:#63647E">Online: <a href="https://www.apacmath.org/">Australian Postgraduate Algebra Colloquium</a>.</span> [<a href="kg/whatis.pdf">slides</a>, <a href="https://www.youtube.com/watch?v=XNPnRach8lI">recording</a>]
@@ -181,6 +180,7 @@
   <ol reversed>
     <li><b>22 April 2026</b>: <i>Secondary polytopes</i> in Topology Group Meeting, <a href="tchng/talk2026_modulispaces.pdf">slides</a>.
     <li><b>5 February 2026</b>: 5 minute talk in <a href="https://www.slmath.org/programs/368">Topological and Geometric Structures in Low Dimensions</a> programme (SLMATH), <a href="kg/talk2026_msri.pdf">slides</a>.
+    <li><b>27 November 2025</B>: <i>What do knots have to do with algebra?</i> at the <a href="https://www.ivvy.com.au/event/COTEX6/home.html">2025 NZMS Colloquium</a> (Waikato Uni., Hamilton), <a href="kg/talk2025_nzms.pdf">slides</a>.
     <li><b>18 November 2025</B>: <i>Discontinuous subgroups of \(\mathsf{Aut}(\mathbb{S}^2)\) come in real-algebraic families with stable combinatorics</i> at the <a href="https://9thaac.github.io/">9th Australian Algebra Conference</a> (Latrobe Uni., Melbourne), <a href="kg/talk2025_algebra.pdf">slides</a>.
     <li><b>?? August 2025</b>: <i>Spherical designs &amp; numerical cubature</i>, <a href="tight_frames/Talk2025.pdf">slides</a>.
     <li><b>29 August 2025</b>: <i>Gale transforms &amp; rational realisations of polytopes</i> in Topology Group Meeting, <a href="tchng/gale.pdf">slides</a>.
@@ -226,10 +226,40 @@
   </div>
   </div>
 
+  <div id="qdeformed">
+  <h2>\(q\)-deformed real numbers</h2>
+  <span style="float:right;width:20%;margin-left:2em;"><img src="qrationals.gif" alt="What the fundamental domains look like" style="max-width:100%"/></span>
+
+  <blockquote style="width:60%">
+    In general, a \(q\)-analogue of a mathematical object
+    is an object depending on the variable \(q\) that
+    “reduces to” (an admittedly vague term) the
+    original object when we set \(q=1\). To be a
+    “satisfactory” \(q\)-analogue more is required, but
+    there is no precise definition of what is meant by
+    “satisfactory”.
+    <p style="text-align: right">
+    &ndash; R.P. Stanley, <i>Enumerative Combinatorics</i>, p. 30, Vol. I, 2nd ed. Cambridge University Press (2012).
+  </blockquote>
+
+  When \(n\) is an integer, the ratio \( (1-q^n)/(1-q) \) is the \(q\)-deformation (or \(q\)-analogue) of \(n\). Recently
+  many people have been interested in \(q\)-analogues of bigger number systems. Some very influential definitions of \(q\)-deformed rational and
+  real numbers have been introduced by Morier-Genoud and Ovsienko in their 2019 paper <a href="https://www.tandfonline.com/doi/full/10.1080/10586458.2019.1671922">“On \(q\)-Deformed Real Numbers”</a>.
+  These are Laurent series in the variable \(q\). In my recent preprint <a href="https://arxiv.org/abs/2609.29831"><i>Quasi-Fuchsian groups and complex realisations of \(q\)-deformed real numbers</i></a>
+  I study the values of these Laurent series in the complex plane for different values of \(q\). You can also see some <a href="kg/talk2026_qrationals.pdf ">transparency slides</a> I made.
+
+  <p>
+  The animation to the right shows these sets as \(q\) moves around a roughly semicircular arc from \(q=0.3\) to \(q=-0.7\); in my normalisation the normal real numbers are \(q = -1\).
+  At the end of the animation is one of the Fuchsian groups studied by <a href="https://arxiv.org/abs/2603.04295">Perrine Jouteur, Olga Paris-Romaskevich, and Alexander Thomas</a>.
+
+  <p>
+  Other people working on interesting related things in this direction include <a href="https://math.mit.edu/~etingof/">Pavel Etingof</a> and <a href="https://pjouteur.pages.math.cnrs.fr/english_index.html">Perrine Jouteur</a>.
+
+  </div>
 
   <div id="peripheral">
-  <span style="float:right;margin-left:2em;"><img src="kg/grafted_domain.png" alt="What the fundamental domains look like" style="max-width:100%"/></span>
   <h2>Peripheral subgroups of Kleinian groups</h2>
+  <span style="float:right;margin-left:2em;"><img src="kg/grafted_domain.png" alt="What the fundamental domains look like" style="max-width:100%"/></span>
 
   Here is the <a href="https://arxiv.org/abs/2508.00297">preprint</a>, and here is a general-audience explanation
   <blockquote style="width: 60%">
@@ -249,9 +279,9 @@
 
 
   <div id="cones">
+  <h2>Cone manifolds and discrete geometry of indiscrete groups</h2>
   <span style="float:right;width:30%;margin-left:2em;"><img src="cones/conedeform.png" alt="An indiscrete deformation of a genus two function group with controlled cone angle." style="max-width:100%"/>
   <br/><img src="cones/hnn_ext.jpeg" alt="An HNN-extension." style="max-width:100%"/></span>
-  <h2>Cone manifolds and discrete geometry of indiscrete groups</h2>
   The abstract I submitted for my poster at the <a href="https://ms-meet-2024.blogs.auckland.ac.nz/">joint meeting of the NZMS, AustMS and AMS</a> is a good introduction to what I am thinking about currently:
 
   <blockquote style="width: 60%">
@@ -275,8 +305,8 @@
 
 
   <div id="teich">
-  <span style="float:right;width:30%;margin-left:2em;"><img src="kg/rileysliceparabolic.png" style="max-width:100%" alt="The Riley slice"/><br/><img src="kg/farey_triangulation_realp_700.png" alt="The dual complex to the Farey triangulation." style="max-width:100%"/></span>
   <h2>Deformation spaces of rank two Kleinian groups</h2>
+  <span style="float:right;width:30%;margin-left:2em;"><img src="kg/rileysliceparabolic.png" style="max-width:100%" alt="The Riley slice"/><br/><img src="kg/farey_triangulation_realp_700.png" alt="The dual complex to the Farey triangulation." style="max-width:100%"/></span>
 
   <p>The <i>Riley slice</i> is the space of Kleinian groups generated by two parabolic elements such that the quotient manifold is a 3-ball with a rational tangle drilled out. Choosing the rational
   tangle is equivalent to picking a simple closed curve on the boundary sphere. This curve is represented by a word \( W_{p/q} \) in the rank two free group. There exists a smooth family of groups generated
@@ -298,8 +328,8 @@
   </div>
 
   <div id="zoo">
-  <span style="float:right;width:30%;margin-left:2em;"><img src="zoo/fig8gp.png" alt="The figure eight knot group." style="max-width:100%"/></span>
   <h2>A zoo of Kleinian groups</h2>
+  <span style="float:right;width:30%;margin-left:2em;"><img src="zoo/fig8gp.png" alt="The figure eight knot group." style="max-width:100%"/></span>
   There are several useful 'zoos' of Kleinian groups with interesting properties; I collected several interesting groups and families of groups from a few sources,
   and you can find their limit sets <a href="zoo/index.html">on this page</a>.
 
@@ -311,8 +341,8 @@
   </div>
 
   <div id="knots23">
-  <span style="float:right;width:30%;margin-left:2em;"><img src="tchng/knots23/seiferttrefoil.png" alt="A Seifert surface for the trefoil knot." style="max-width:100%"/></span>
   <h2>Minicourse on knot theory and geometry</h2>
+  <span style="float:right;width:30%;margin-left:2em;"><img src="tchng/knots23/seiferttrefoil.png" alt="A Seifert surface for the trefoil knot." style="max-width:100%"/></span>
   In July 2023 I organised a minicourse on knot theory at the University of Auckland, focusing on the representation theory of holonomy groups.
   View the <a href="tchng/knots23/knotsabs.pdf">abstract</a> or download the latest version of the <a href="tchng/knots23/notes.pdf">notes</a>.
 
@@ -388,14 +418,14 @@
   </div>
 
   <div id="spherical_designs">
-  <span class="rightmargin"><img src="tight_frames/design.png" alt="A diagram of a spherical design." style="max-width:100%"/><br/>A spherical \((3,3)\)-design in \( \mathbb{R}^3 \) of 16 vectors.</span>
   <h2>Spherical designs</h2>
+  <span style="float:right;width:30%;margin-left:2em;"><img src="tight_frames/design.png" alt="A diagram of a spherical design." style="max-width:100%"/><br/>A spherical \((3,3)\)-design in \( \mathbb{R}^3 \) of 16 vectors.</span>
   Spherical \((t,t)\)-designs are arrangements of points on the sphere (possibly with weights) which are spaced 'far apart from each other': they are finite sets in \( \mathbb{R}^d \)
   such that the integral over the sphere of each homogeneous polynomial of degree \(2t\) in \( d \) variables is equal to its average value on the set. There are generalisations
   of this definition to subsets of \( \mathbb{C}^d \) and \( \mathbb{H}^d \) (the \(d\)-fold product of the Hamiltonian quaternion algebra, not hyperbolic \(d\)-space!).
 
   <h3>Optimal designs and near-designs</h3>
-  <a href="https://www.math.auckland.ac.nz/~waldron/">Shayne Waldron</a> and I have a paper in preparation: <a href="https://arxiv.org/abs/2405.19353"><i>Putatively optimal projective spherical designs with little apparent symmetry</i></a>,
+  <a href="https://www.math.auckland.ac.nz/~waldron/">Shayne Waldron</a> and I have a paper, <a href="https://doi.org/10.1002/jcd.21979"><i>Putatively optimal projective spherical designs with little apparent symmetry</i></a>,
   computing various spherical designs in order to find those of minimal order; a large set of designs and near-designs are archived on on Zenodo
   at <a href="https://doi.org/10.5281/zenodo.6443356">DOI:&nbsp;10.5281/zenodo.6443356</a>. You can look at the code used to generate these
   on <a href="https://github.com/aelzenaar/tightframes">GitHub</a>; it uses the <a href="https://www.manopt.org/">Manopt optimisation toolbox</a>. This work was was funded in
@@ -410,8 +440,9 @@
   </div>
 
   <div id="theses">
-  <span class="rightmargin"><img src="wordcloud.jpg" alt="Words about the Riley slice" style="max-width:100%"/></span>
   <h2>BSc(hons) dissertation, MSc thesis, and PhD thesis</h2>
+  <span style="float:right;width:20%;margin-left:2em;"><img src="wordcloud.jpg" alt="Words about the Riley slice" style="max-width:100%"/></span>
+
   I completed my <a href="hons/dissertation.pdf">BSc(Hons) dissertation</a> in 2020 under the supervision of Dr. Jeroen Schillewaert.
   <p>
   My <a href="msc_thesis.pdf">Master of Science thesis</a> was completed in 2021-22 in the Department of Mathematics at the <a href="https://auckland.ac.nz">University of Auckland</a>, under the supervision
@@ -424,8 +455,6 @@
   thereafter.
 
   </div>
-
-<!--    <p>Teaching: <a href="tchng/evidence.html">evidence on small-group teaching and attendance</a> &#x25AB; <a href="tchng/mth1030.2026-2/week2.pdf">Week 2</a> -->
 
   <footer>
     Other web presences:
@@ -441,6 +470,8 @@
 
     <b>NO AI TRAINING:</b> Without in any way limiting the author's exclusive rights under copyright, any use of this website and the documents hosted here to train generative artificial intelligence (AI) technologies
     to generate text or for any other purpose is expressly prohibited. The author reserves all rights to license uses of this work for generative AI training and development of machine learning language models.
+
+    <p>This website copyright &copy; 2020-2026 Alex Elzenaar, all rights reserved.
   </footer>
 
   </body>
