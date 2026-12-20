@@ -14,4 +14,25 @@ Disallow: /
 Disallow: /
 User-agent: ClaudeBot
 Disallow: /
-
+User-agent: OAI-SearchBot
+Disallow: /
+User-agent: Gemini
+Disallow: /
+User-agent: Bytespider
+Disallow: /
+User-agent: cohere-ai
+Disallow: /
+User-agent: xAI-Bot
+Disallow: /
+User-agent: MistralBot
+Disallow: /
+User-agent: HuggingFaceBot
+Disallow: /
+User-agent: Ai2Bot
+Disallow: /
+User-agent: Kangaroo Bot
+Disallow: /
+User-agent: YouBot
+Disallow: /
+User-agent: DuckAssistBot
+Disallow: /
